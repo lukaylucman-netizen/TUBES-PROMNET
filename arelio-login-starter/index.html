@@ -1,93 +1,316 @@
+
 <!doctype html>
 <html lang="id">
   <head>
+    <!-- Pengaturan dasar halaman -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#fff8ed" />
-    <meta name="description" content="Arelio — Your Personal Learning Space" />
+    <meta
+      name="description"
+      content="Arelio — Your Personal Learning Space"
+    />
+
+    <link rel="icon" type="image/png" href="/assets/icon-arelio.png" />
+
+    <!-- Judul website -->
     <title>Arelio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Menghubungkan Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Menghubungkan file CSS -->
     <link rel="stylesheet" href="/src/css/output.css" />
   </head>
+
   <body class="min-h-screen bg-cream text-ink antialiased">
+
+    <!-- =================================================
+         BAGIAN UTAMA HALAMAN LOGIN
+         ================================================= -->
+
     <main class="login-shell">
+
+      <!-- Dekorasi latar belakang -->
       <div class="ambient ambient-one"></div>
       <div class="ambient ambient-two"></div>
 
-      <header class="absolute left-6 top-6 z-10 flex items-center gap-3 sm:left-10 sm:top-8">
-        <div class="brand-mark"><span></span></div>
-        <span class="font-display text-2xl font-extrabold tracking-tight">Arelio</span>
+      <!-- =================================================
+           HEADER BRAND DESKTOP
+           Disembunyikan pada tampilan HP melalui CSS
+           ================================================= -->
+
+      <header class="site-header">
+        <img
+          src="/assets/arelio.png"
+          alt="Arelio"
+          class="arelio-logo-image"
+        />
       </header>
 
+
+      <!-- =================================================
+           KERANGKA UTAMA LOGIN
+           ================================================= -->
+
       <section class="login-layout">
-        <div class="illustration-panel">
+
+        <!-- ===============================================
+             PANEL KIRI: ILUSTRASI DESKTOP
+             =============================================== -->
+
+        <section class="illustration-panel">
+
+          <!-- Judul dan deskripsi Arelio -->
           <div class="illustration-copy">
-            <span class="eyebrow">YOUR PERSONAL LEARNING SPACE</span>
-            <h1>Belajar lebih terarah,<br>bertumbuh setiap hari.</h1>
-            <p>Satu ruang untuk menyimpan materi, memahami hal baru, dan merayakan progresmu.</p>
-          </div>
-          <div class="art-scene" aria-label="Ilustrasi kucing lucu sedang membaca buku">
-            <div class="art-sun"></div>
-            <div class="art-leaf leaf-a"></div><div class="art-leaf leaf-b"></div>
-            <div class="book book-back"></div><div class="book book-mid"></div><div class="book book-front"></div>
-            <div class="cat">
-              <div class="cat-ear ear-left"></div><div class="cat-ear ear-right"></div>
-              <div class="cat-face">
-                <div class="cat-eye eye-left"></div><div class="cat-eye eye-right"></div>
-                <div class="cat-blush blush-left"></div><div class="cat-blush blush-right"></div>
-                <div class="cat-nose"></div><div class="cat-mouth"></div>
-              </div>
-              <div class="cat-body"></div>
-              <div class="open-book"><span></span><span></span></div>
-            </div>
-            <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
-            <div class="floating-note">small steps, big progress ✨</div>
-          </div>
-          <div class="panel-foot"><span class="tiny-dot"></span> Your journey starts with one little step.</div>
-        </div>
+            <span class="eyebrow">
+              YOUR PERSONAL LEARNING SPACE
+            </span>
 
-        <div class="form-side">
+            <h1>
+              Belajar lebih terarah,<br />
+              bertumbuh setiap hari.
+            </h1>
+
+            <p>
+              Satu ruang untuk menyimpan materi, memahami hal baru,
+              dan merayakan progresmu.
+            </p>
+          </div>
+
+          <!-- Maskot utama Arelio -->
+          <div class="art-scene">
+            <img
+              src="/assets/arelio-mascot.png"
+              alt="Maskot kucing Arelio sedang membaca buku"
+              class="arelio-mascot"
+            />
+
+            <div class="floating-note">
+              small steps, big progress ✨
+            </div>
+          </div>
+
+          <!-- Teks bagian bawah panel -->
+          <div class="panel-foot">
+            <span class="tiny-dot"></span>
+            Your journey starts with one little step.
+          </div>
+
+        </section>
+
+
+        <!-- ===============================================
+             PANEL KANAN: FORM LOGIN
+             =============================================== -->
+
+        <section class="form-side">
+
           <div class="login-card">
-            <div class="mobile-mascot">
-              <div class="mini-cat">🐱</div>
-            </div>
-            <div class="card-heading">
-              <div class="small-brand"><div class="brand-mark small"><span></span></div><b>Arelio</b></div>
-              <p class="eyebrow">WELCOME BACK</p>
-              <h2>Halow, Barudawg! <span>👋</span></h2>
-              <p class="muted">Masuk untuk melanjutkan perjalanan belajarmu.</p>
+
+            <!-- Logo dan nama Arelio khusus HP -->
+            <!-- Logo header desktop akan disembunyikan di HP -->
+            <div class="small-brand">
+              <img
+                src="/assets/arelio.png"
+                alt="Arelio"
+                class="arelio-logo-image"
+              />
             </div>
 
-            <button id="googleSignIn" class="google-button" type="button">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.89c-.58 2.96-2.26 5.47-4.73 7.16l7.28 5.65c4.25-3.92 6.7-9.7 6.7-17.28Z"/><path fill="#FBBC05" d="M10.53 28.59A14.4 14.4 0 0 1 9.75 24c0-1.59.27-3.13.76-4.59l-7.98-6.2A23.9 23.9 0 0 0 0 24c0 3.88.93 7.55 2.56 10.78l7.97-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.82l-7.28-5.65c-2.02 1.36-4.6 2.17-8.62 2.17-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg>
+
+            <!-- Maskot khusus tampilan HP -->
+            <div class="mobile-mascot">
+              <img
+                src="/assets/arelio-mascot.png"
+                alt="Maskot Arelio"
+                class="arelio-mascot-mobile"
+              />
+            </div>
+
+            <p class="mobile-tagline">
+              a little space to grow and learn ✿
+            </p>
+
+            <!-- Judul dan pengantar form -->
+            <div class="card-heading">
+              <p class="eyebrow">
+                WELCOME BACK
+              </p>
+
+              <h2>
+                Halo, Learner! <span>👋</span>
+              </h2>
+
+              <p class="muted">
+                Masuk untuk melanjutkan perjalanan belajarmu.
+              </p>
+            </div>
+
+
+            <!-- ===========================================
+                 LOGIN MENGGUNAKAN GOOGLE
+                 =========================================== -->
+
+            <button
+              id="googleSignIn"
+              class="google-button"
+              type="button"
+            >
+              <!-- Ikon Google -->
+              <img
+                src="/assets/google-icon.svg"
+                alt=""
+                class="google-icon"
+              />
+
               <span>Lanjutkan dengan Google</span>
             </button>
-            <div class="divider"><span>atau</span></div>
+
+
+            <!-- Pemisah login -->
+            <div class="divider">
+              <span>atau</span>
+            </div>
+
+
+            <!-- ===========================================
+                 LOGIN MENGGUNAKAN EMAIL
+                 =========================================== -->
 
             <form id="emailForm" class="email-form">
-              <label for="email">Alamat email</label>
-              <input id="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
-              <label for="password">Password</label>
+
+              <!-- Input email -->
+              <label for="email">
+                Alamat email
+              </label>
+
+              <input
+                id="email"
+                type="email"
+                placeholder="nama@email.com"
+                autocomplete="email"
+                required
+              />
+
+
+              <!-- Input password -->
+              <label for="password">
+                Password
+              </label>
+
               <div class="password-wrap">
-                <input id="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required minlength="6">
-                <button id="togglePassword" type="button" aria-label="Tampilkan password">Lihat</button>
+                <input
+                  id="password"
+                  type="password"
+                  placeholder="Masukkan password"
+                  autocomplete="current-password"
+                  required
+                  minlength="6"
+                />
+
+                <button
+                  id="togglePassword"
+                  type="button"
+                  aria-label="Tampilkan password"
+                >
+                  Lihat
+                </button>
               </div>
+
+
+              <!-- Opsi ingat akun dan lupa password -->
               <div class="form-options">
-                <label class="remember"><input type="checkbox" id="rememberMe" checked> <span>Ingat saya</span></label>
-                <button class="text-link" type="button" id="forgotPassword">Lupa password?</button>
+
+                <label class="remember">
+                  <input
+                    type="checkbox"
+                    id="rememberMe"
+                    checked
+                  />
+                  <span>Ingat saya</span>
+                </label>
+
+                <button
+                  class="text-link"
+                  type="button"
+                  id="forgotPassword"
+                >
+                  Lupa password?
+                </button>
+
               </div>
-              <button class="primary-button" id="emailSignIn" type="submit">Masuk ke Arelio <span></span></button>
+
+
+              <!-- Tombol masuk -->
+              <button
+                class="primary-button"
+                id="emailSignIn"
+                type="submit"
+              >
+                Masuk ke Arelio <span></span>
+              </button>
+
             </form>
-            <p class="signup-line">Belum punya akun? <button id="createAccount" class="text-link" type="button">Daftar sekarang</button></p>
-            <p id="statusMessage" class="status-message" role="status" aria-live="polite"></p>
-            <p class="terms">Dengan masuk, kamu menyetujui <a href="#">Ketentuan Layanan</a> dan <a href="#">Kebijakan Privasi</a> Arelio.</p>
+
+
+            <!-- ===========================================
+                 PENDAFTARAN AKUN
+                 =========================================== -->
+
+            <p class="signup-line">
+              Belum punya akun?
+
+              <button
+                id="createAccount"
+                class="text-link"
+                type="button"
+              >
+                Daftar sekarang
+              </button>
+            </p>
+
+
+            <!-- Pesan status login -->
+            <p
+              id="statusMessage"
+              class="status-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+
+
+            <!-- Persetujuan ketentuan layanan -->
+            <p class="terms">
+              Dengan masuk, kamu menyetujui
+              <a href="#">Ketentuan Layanan</a>
+              dan
+              <a href="#">Kebijakan Privasi</a>
+              Arelio.
+            </p>
+
           </div>
-          <p class="copyright">© 2026 Arelio. Made for curious minds.</p>
-        </div>
+
+
+          <!-- Copyright -->
+          <p class="copyright">
+            © 2026 Arelio. Made for curious minds.
+          </p>
+
+        </section>
+
       </section>
     </main>
+
+
+    <!-- Menghubungkan JavaScript utama -->
     <script type="module" src="/src/js/main.js"></script>
+
   </body>
 </html>
